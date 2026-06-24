@@ -289,5 +289,5 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 For issues, questions, or contributions:
 - Open an issue on GitHub
-- Contact: @YOUR_HANDLE
+- Contact: israeldavid1999"gmail.com
 - Documentation: Full skill docs in `skill/` directory

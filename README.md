@@ -68,7 +68,7 @@ This skill automates these workflows, giving LPs a unified, intelligent command 
 ### Recommended: Custom Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/position-manager-skill.git
+git clone https://github.com/KingLinux24/position-manager-skill.git
 cd position-manager-skill
 ./install-custom.sh
 ```
